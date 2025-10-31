@@ -1,0 +1,306 @@
+// N-ary Tree
+digraph {
+	"Module
+2025-10-20 18-49-35
+addition
+Programer" -> "Assign
+2025-10-20 18-49-35
+Programer
+a=116
+
+
+"
+	"Assign
+2025-10-20 18-49-35
+Programer
+a=116
+
+
+" -> "Name
+2025-10-20 18-49-35
+a=116
+
+
+
+1"
+	"Name
+2025-10-20 18-49-35
+a=116
+
+
+
+1" -> "Store
+2025-10-20 18-49-35
+a=116
+
+
+
+1"
+	"Assign
+2025-10-20 18-49-35
+Programer
+a=116
+
+
+" -> "Constant
+2025-10-20 18-49-35
+a=116
+
+
+
+1"
+	"Module
+2025-10-20 18-49-35
+addition
+Programer" -> "ClassDef
+2025-10-20 18-49-55
+addition
+CodeGeeX"
+	"ClassDef
+2025-10-20 18-49-55
+addition
+CodeGeeX" -> "FunctionDef
+2025-10-20 18-49-52
+addition
+CodeGeeX"
+	"FunctionDef
+2025-10-20 18-49-52
+addition
+CodeGeeX" -> "Assign
+2025-10-20 18-49-55
+CodeGeeX
+class UserProfile":"
+    def __init__(self, name, age)":
+        self.name = name
+
+	"Assign
+2025-10-20 18-49-55
+CodeGeeX
+class UserProfile":"
+    def __init__(self, name, age)":
+        self.name = name
+ -> "Attribute
+2025-10-20 18-49-52
+class UserProfile":"
+    def __init__(self, name, age)":
+        self.name = name
+
+2
+	"Attribute
+2025-10-20 18-49-52
+class UserProfile":"
+    def __init__(self, name, age)":
+        self.name = name
+
+2 -> "Name
+2025-10-20 18-49-52
+class UserProfile":"
+    def __init__(self, name, age)":
+        self.name = name
+
+2
+	"Name
+2025-10-20 18-49-52
+class UserProfile":"
+    def __init__(self, name, age)":
+        self.name = name
+
+2 -> "Load
+2025-10-20 18-49-52
+class UserProfile":"
+    def __init__(self, name, age)":
+        self.name = name
+
+2
+	"Attribute
+2025-10-20 18-49-52
+class UserProfile":"
+    def __init__(self, name, age)":
+        self.name = name
+
+2 -> "Store
+2025-10-20 18-49-52
+class UserProfile":"
+    def __init__(self, name, age)":
+        self.name = name
+
+2
+	"Assign
+2025-10-20 18-49-55
+CodeGeeX
+class UserProfile":"
+    def __init__(self, name, age)":
+        self.name = name
+ -> "Name
+2025-10-20 18-49-52
+class UserProfile":"
+    def __init__(self, name, age)":
+        self.name = name
+
+2
+	"Name
+2025-10-20 18-49-52
+class UserProfile":"
+    def __init__(self, name, age)":
+        self.name = name
+
+2 -> "Load1
+2025-10-20 18-49-52
+class UserProfile":"
+    def __init__(self, name, age)":
+        self.name = name
+
+2
+	"FunctionDef
+2025-10-20 18-49-52
+addition
+CodeGeeX" -> "Assign
+2025-10-20 18-50-00
+CodeGeeX
+self.age = age"
+	"Assign
+2025-10-20 18-50-00
+CodeGeeX
+self.age = age" -> "Attribute
+2025-10-20 18-50-00
+self.age = age
+5"
+	"Attribute
+2025-10-20 18-50-00
+self.age = age
+5" -> "Name
+2025-10-20 18-50-00
+self.age = age
+5"
+	"Name
+2025-10-20 18-50-00
+self.age = age
+5" -> "Load
+2025-10-20 18-50-00
+self.age = age
+5"
+	"Attribute
+2025-10-20 18-50-00
+self.age = age
+5" -> "Store
+2025-10-20 18-50-00
+self.age = age
+5"
+	"Assign
+2025-10-20 18-50-00
+CodeGeeX
+self.age = age" -> "Name
+2025-10-20 18-50-00
+self.age = age
+5"
+	"Name
+2025-10-20 18-50-00
+self.age = age
+5" -> "Load1
+2025-10-20 18-50-00
+self.age = age
+5"
+	"FunctionDef
+2025-10-20 18-49-52
+addition
+CodeGeeX" -> "arguments
+2025-10-20 18-49-52
+class UserProfile":"
+    def __init__(self, name, age)":
+        self.name = name
+
+2
+	"arguments
+2025-10-20 18-49-52
+class UserProfile":"
+    def __init__(self, name, age)":
+        self.name = name
+
+2 -> "arg
+2025-10-20 18-49-52
+class UserProfile":"
+    def __init__(self, name, age)":
+        self.name = name
+
+2
+	"ClassDef
+2025-10-20 18-49-55
+addition
+CodeGeeX" -> "FunctionDef1
+2025-10-20 18-50-25
+addition
+Programer"
+	"FunctionDef1
+2025-10-20 18-50-25
+addition
+Programer" -> "Expr
+2025-10-20 18-50-12
+CodeGeeX
+def greet(self)":"
+    print(\"Hello\")
+"
+	"Expr
+2025-10-20 18-50-12
+CodeGeeX
+def greet(self)":"
+    print(\"Hello\")
+" -> "Call
+2025-10-20 18-50-12
+CodeGeeX
+def greet(self)":"
+    print(\"Hello\")
+"
+	"Call
+2025-10-20 18-50-12
+CodeGeeX
+def greet(self)":"
+    print(\"Hello\")
+" -> "Name
+2025-10-20 18-50-25
+def greet(self)":"
+    print(\"Hello\")
+
+2"
+	"Name
+2025-10-20 18-50-25
+def greet(self)":"
+    print(\"Hello\")
+
+2" -> "Load
+2025-10-20 18-50-25
+def greet(self)":"
+    print(\"Hello\")
+
+2"
+	"Call
+2025-10-20 18-50-12
+CodeGeeX
+def greet(self)":"
+    print(\"Hello\")
+" -> "Constant
+2025-10-20 18-50-25
+def greet(self)":"
+    print(\"Hello\")
+
+2"
+	"FunctionDef1
+2025-10-20 18-50-25
+addition
+Programer" -> "arguments
+2025-10-20 18-50-25
+def greet(self)":"
+    print(\"Hello\")
+
+2"
+	"arguments
+2025-10-20 18-50-25
+def greet(self)":"
+    print(\"Hello\")
+
+2" -> "arg
+2025-10-20 18-50-25
+def greet(self)":"
+    print(\"Hello\")
+
+2"
+}
