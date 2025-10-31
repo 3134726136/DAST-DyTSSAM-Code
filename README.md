@@ -1,0 +1,6 @@
+- **Information3.sql**: Contains the complete raw behavioral dataset, comprising 55,000 records with fields such as timestamp, location, code origin, and code content.
+- **MyDASTTest/**: Implements the full pipeline for constructing Dynamic Abstract Syntax Trees (DASTs), including behavior log extraction, data filtering, subtree generation, and dynamic updates.
+- **order_detail005.py**: Processes raw DASTs by performing statement block segmentation and conditional subtree decomposition.
+- **DATA4/**: The fully processed dataset. Each finalized DAST is split into three separate files storing node attributes, syntactic/structural edges, and program dependency relations, respectively.
+- **DAST-DyTSSAM/**: Full implementation of the DyTSSAM model, including data loading and splitting, model architecture, and training procedures.
+- **DAST-DyTSSAM-v1/ ~ DAST-DyTSSAM-v3/**: Ablation study variants of DyTSSAM, designed to evaluate the contribution of individual components to overall model performance.
